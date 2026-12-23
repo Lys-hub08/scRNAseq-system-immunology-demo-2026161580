@@ -1,0 +1,22 @@
+# Normalise line endings: text files are stored with LF in the repository
+* text=auto eol=lf
+
+# R scripts and documentation are always text
+*.R     text eol=lf
+*.Rmd   text eol=lf
+*.md    text eol=lf
+*.csv   text eol=lf
+*.tsv   text eol=lf
+
+# Windows batch / PowerShell helpers keep CRLF
+*.ps1   text eol=crlf
+*.bat   text eol=crlf
+
+# Binary assets are never diffed
+*.pdf   binary
+*.png   binary
+*.jpg   binary
+*.rds   binary
+*.h5    binary
+*.h5ad  binary
+*.loom  binary
