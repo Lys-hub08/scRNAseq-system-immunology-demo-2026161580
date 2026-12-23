@@ -30,6 +30,7 @@ scRNAseq-system-immunology-demo-学号/
 ├── .gitattributes
 │
 ├── scripts/
+│   ├── 00_setup_environment.R
 │   ├── 01_create_seurat_object.R
 │   └── 02_qc_cluster_marker.R
 │
@@ -70,6 +71,7 @@ These files are ignored by `.gitignore` and are **not** uploaded to GitHub.
 ## Running order
 
 ```bash
+Rscript scripts/00_setup_environment.R   # once, installs/checks R packages
 Rscript scripts/01_create_seurat_object.R
 Rscript scripts/02_qc_cluster_marker.R
 ```
