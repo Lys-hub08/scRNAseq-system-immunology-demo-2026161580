@@ -77,9 +77,10 @@ seu <- FindNeighbors(
   dims = 1:30
 )
 
+# Resolution raised to 0.8 for revision 1 to resolve the myeloid sub-clusters
 seu <- FindClusters(
   seu,
-  resolution = 0.5
+  resolution = 0.8
 )
 
 # 9. UMAP
@@ -139,6 +140,7 @@ marker_genes <- c(
   "LYZ", "LST1",               # Myeloid cells
   "S100A8", "S100A9",          # Neutrophils / inflammatory myeloid cells
   "FCGR3A", "MS4A7",           # Monocytes / macrophages
+  "CD14", "CD68", "HLA-DRA",   # Monocyte / antigen-presenting myeloid markers (revision 1)
   "MKI67", "TOP2A"             # Proliferating cells
 )
 

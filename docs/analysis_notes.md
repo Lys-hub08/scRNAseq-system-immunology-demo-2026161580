@@ -43,8 +43,16 @@ percent.mt < 15
 ```text
 Variable genes = 3000
 PCA dimensions = 1:30
-Resolution = 0.5
+Resolution = 0.8 (revision 1; 0.5 in the submitted version)
 UMAP dimensions = 1:30
+```
+
+## Revision 1 changes
+
+```text
+Clustering resolution: 0.5 -> 0.8, to separate myeloid sub-clusters.
+Marker panel: added CD14, CD68 and HLA-DRA for antigen-presenting myeloid cells.
+Reason: reviewer asked to resolve the monocyte / macrophage heterogeneity.
 ```
 
 ## Marker gene analysis
